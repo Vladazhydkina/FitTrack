@@ -1,50 +1,37 @@
-# Welcome to your Expo app 👋
+# FitTrack 🏋️‍♂️
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Кросплатформний мобільний застосунок для комплексного відстеження фізичного розвитку, логування тренувань та аналізу статистики. Розроблений для забезпечення зручної взаємодії між спортсменами та тренерами.
 
-## Get started
+## 🌟 Основні можливості
 
-1. Install dependencies
+Застосунок має гнучку рольову модель та адаптується під потреби користувача:
 
-   ```bash
-   npm install
-   ```
+- **Рольова система доступу:** Розподіл функціоналу на профілі «Спортсмен» та «Тренер».
+- **Конструктор тренувань:** Створення власних тренувальних планів, кастомних вправ та імпорт готових програм за 6-значним кодом від тренера.
+- **Покрокове логування:** Зручний інтерфейс активної фази тренування з фіксацією підходів (вага/повторення/час) та вбудованим таймером відпочинку.
+- **Детальна аналітика:** Візуалізація прогресу через календар активності, графіки динаміки ваги та діаграми розподілу навантажень.
+- **Гейміфікація:** Система ігрових досягнень для підвищення мотивації та залученості спортсменів.
 
-2. Start the app
+## 🛠 Технологічний стек
 
-   ```bash
-   npx expo start
-   ```
+- **Клієнтська частина:** React Native (Expo), TypeScript
+- **Навігація:** Expo Router (File-based routing), React Navigation
+- **База даних та Бекенд:** Supabase (PostgreSQL, Authentication, Row Level Security)
+- **Зберігання станів та кешування:** Async Storage
+- **Візуалізація даних:** React Native Gifted Charts, React Native Calendars
+- **Анімації:** React Native Reanimated
 
-In the output, you'll find options to open the app in a
+## 🏗 Архітектура проєкту
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Застосунок побудовано за модульним принципом із чітким розділенням відповідальності:
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+1. **Рівень представлення (UI):** Візуальні компоненти, екрани застосунку та модуль навігації.
+2. **Рівень бізнес-логіки:** Модуль логіки тренувань, рольової маршрутизації та валідації даних.
+3. **Рівень доступу до даних:** Модуль мережевих запитів (Supabase Client) та локального кешування.
 
-## Get a fresh project
+## 📁 Структура директорій
 
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- `/app` — маршрутизація екранів (Tabs, Stacks) та головні екрани застосунку.
+- `/components` — перевикористовувані UI-компоненти.
+- `/constants` — константи конфігурації (кольори, теми тощо).
+- `/assets` — статичні файли (іконки, зображення, шрифти).
